@@ -9,6 +9,10 @@ An web interface that provides an http query interface to the datastore
 And a grafana container that provides the built plugin and example dashboards
 This demonstration will assume a single host, but configuration options will allow of a multi-host implementation of the containers
 
+![image](https://user-images.githubusercontent.com/20071427/184017704-31e278c5-f9ed-4d50-8179-f449cb50761b.png)
+
+
+
 The initial component to be deployed is the datastore container here:
 https://github.com/mshow34jt/datastore_container
 This will require you to download vitess from github and install the prerequisites for building the docker local example container. The datastore container projects will overlay the actual implementation files over the Vitess example. When starting with a new installation, there are 2 example initialization scripts provided as examples to demonstrate both a 2 way sharded or a 16 way sharded database and to load the schema.
