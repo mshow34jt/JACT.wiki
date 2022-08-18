@@ -27,6 +27,11 @@ https://github.com/mshow34jt/LDMSParsers
 Before the analysis will be effective at automated analysis, the database will need to be primed with some data An example file for tests and metadata are provided in /jobmon/bin within the container named tests.csv and md.csv respectively from within the container, inserttests.pl and insertmd.pl can be run with your own version of these csv files to fill out the database.
 A utility is provided to compare the database's perspective of running jobs vs the most recent slurm output named runjcc. To sync the current state of jobs to the most recent slurm status, execute runjccfix
 
+There are components that at the time of this writing are incomplete in the analysis engine:
+![image](https://user-images.githubusercontent.com/20071427/185489200-5031149f-cc69-4674-9663-a21765e8dbac.png)
+
+
+
 The 3rd component to implement is the web service container:
 https://github.com/jeremyenos/wscont
 detailed instructions are container within
