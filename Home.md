@@ -33,3 +33,7 @@ detailed instructions are container within
 
 Finally, the frontend is implemented using a standard grafana container and extended using the implementation here:
 https://github.com/mshow34jt/grafana_container
+
+
+Notes:
+If you will be making changes to configuration files that are being cloned from the github, you will need to modify the docker or singularity container files. My suggestion would be to clone the relevant repositories, make the changes and point the docker/singularity definition to clone from the local modified copy.
